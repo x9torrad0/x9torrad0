@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá!
 
-<!--
-**x9torrad0/x9torrad0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com social media, produção de conteúdo e edição de vídeo.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Gestão de redes sociais
+- Gravação e edição de vídeo vertical
+- Fotografia
+- Copy e campanhas
+
+
+
+
